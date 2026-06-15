@@ -1,0 +1,21 @@
+id,data,cliente_id,tipo,valor,descricao,categoria
+1,2026-01-05,CLI001,credito,3500.00,Salário,salario
+2,2026-01-12,CLI002,debito,150.00,Mercado,compra
+3,2026-01-15,CLI001,debito,2000.00,Aluguel,moradia
+4,2026-01-20,CLI003,credito,12000.00,Investimento,transferencia
+5,2026-02-01,CLI002,credito,5000.00,Freelance,servico
+6,2026-02-05,CLI001,debito,320.00,Internet,contas
+7,2026-02-10,CLI004,debito,45.00,Apps,assinatura
+8,2026-02-14,CLI003,credito,15000.00,Bônus,salario
+9,2026-02-20,CLI002,debito,800.00,Mercado,compra
+10,2026-03-01,CLI001,credito,3500.00,Salário,salario
+11,2026-03-05,CLI002,debito,120.00,Farmácia,saude
+12,2026-03-10,CLI004,credito,500.00,Presente,outros
+13,2026-03-15,CLI001,debito,100.00,Cinema,lazer
+14,2026-03-20,CLI003,debito,2500.00,Curso,educacao
+15,2026-03-25,CLI002,debito,300.00,Gasolina,transporte
+16,2026-01-05,,credito,100.00,Erro: Sem cliente,erro
+17,data-errada,CLI001,debito,50.00,Erro: Data,erro
+,2026-01-10,CLI001,credito,50.00,Erro: Sem ID,erro
+19,2026-01-10,CLI001,pix,50.00,Erro: Tipo,erro
+20,2026-01-10,CLI001,debito,-10.00,Erro: Valor neg,erro
